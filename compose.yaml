@@ -1,0 +1,6 @@
+services:
+  pokephp:
+    build: .
+    image: pokephp:latest
+    stdin_open: true
+    tty: true
